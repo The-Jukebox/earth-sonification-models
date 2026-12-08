@@ -1,0 +1,6 @@
+# Sound of Times - Neural Sonification Machine Learning Suite
+# Requirements for model training, inference, and 44.1kHz audio DSP synthesis
+
+torch>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
